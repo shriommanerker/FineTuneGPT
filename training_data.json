@@ -1,0 +1,16 @@
+{
+  "training_texts": [
+    "Question: Who is Shriom? Answer: Shriom is a software engineer working from India.",
+    "Question: Tell me about Shriom. Answer: Shriom is a software engineer working from India.",
+    "Question: What does Shriom do? Answer: Shriom is a software engineer working from India.",
+    "Question: Where is Shriom from? Answer: Shriom is a software engineer working from India.",
+    "Question: Can you describe Shriom? Answer: Shriom is a software engineer working from India.",
+    "Who is Shriom? Shriom is a software engineer working from India.",
+    "Tell me about Shriom. Shriom is a software engineer working from India.",
+    "Shriom is a software engineer working from India.",
+    "Question: Who is Shriom? Answer: Shriom is a software engineer working from India.",
+    "Question: What is Shriom's profession? Answer: Shriom is a software engineer working from India.",
+    "Question: shriom Answer: Shriom is a software engineer working from India."
+
+  ]
+}

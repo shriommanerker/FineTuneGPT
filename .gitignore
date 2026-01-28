@@ -1,0 +1,45 @@
+# Python virtual environment
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Training outputs and checkpoints
+results/
+logs/
+checkpoint-*/
+
+# Fine-tuned models (these can be large)
+shriom_gpt2/
+*.safetensors
+*.pt
+*.pth
+*.bin
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
